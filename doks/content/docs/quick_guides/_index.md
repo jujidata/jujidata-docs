@@ -72,6 +72,8 @@ layout: "single"
 4. **下载桌面版**：使用预标注插件需下载并安装桌面版（支持 macOS, Windows, Linux）。
 5. **验收与结算**：在线抽检质检，确认金额后完成数据交付。
 
+如需创建自主采集或外包采集项目，请参阅[快速上手：数据采集](/docs/quick_guides/data-collection/)。
+
 **联系我们：** 访问 [jujidata.com](https://jujidata.com) 开启您的数据价值之旅。
 
 您需要我为您生成更详细的 API 开发文档，或是针对甲乙双方法人代表的合作协议范本吗？

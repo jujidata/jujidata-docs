@@ -98,7 +98,7 @@ params:
         </svg>
       </div>
       <h5>快速上手指南</h5>
-      <p>包含甲方接入指南、供应商操作手册等核心流程介绍。</p>
+      <p>包含甲方、供应商、自标注与数据采集等核心操作流程。</p>
     </div>
   </a>
 </div>
@@ -111,8 +111,22 @@ params:
             <path d="M4 0h5.293A1 1 0 0 1 10 .293L13.707 4a1 1 0 0 1 .293.707V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zm5.5 1.5v2a1 1 0 0 0 1 1h2l-3-3zM4.5 6a.5.5 0 0 0 0 1h7a.5.5 0 0 0 0-1h-7zm0 2.5a.5.5 0 0 0 0 1h7a.5.5 0 0 0 0-1h-7zm0 2.5a.5.5 0 0 0 0 1h4a.5.5 0 0 0 0-1h-4z"/>
           </svg>
         </div>
-        <h5>模版使用</h5>
+        <h5>标注模板使用</h5>
         <p>浏览并学习如何使用 2D 矩形框等多种标注工具模板。</p>
+      </div>
+    </a>
+  </div>
+
+  <div class="col">
+    <a href="/docs/collection-templates/" class="docs-nav-card">
+      <div class="card-body">
+        <div class="docs-icon-wrapper" style="color: #0f766e;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 1a5 5 0 0 0-2.5 9.33V12a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-1.67A5 5 0 0 0 8 1zm1.5 12.5h-3a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1zM6 15h4a.5.5 0 0 0 0-1H6a.5.5 0 0 0 0 1z"/>
+          </svg>
+        </div>
+        <h5>采集模板使用</h5>
+        <p>了解如何配置采集表单，并使用人脸采集模板收集照片与信息。</p>
       </div>
     </a>
   </div>

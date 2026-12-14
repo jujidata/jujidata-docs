@@ -20,11 +20,18 @@
   weight = 10
   pageRef = "/docs/quick_guides" # 指向该目录的 _index.md
 
-# --- 模版使用 大分类 ---
+# --- 标注模板使用 大分类 ---
 [[sidebar_docs]]
-  name = "模版使用"
+  name = "标注模板使用"
+  identifier = "模版使用"
   weight = 20
   pageRef = "/docs/templates"
+
+[[sidebar_docs]]
+  name = "采集模板使用"
+  identifier = "采集模板使用"
+  weight = 21
+  pageRef = "/docs/collection-templates"
 
 # --- 概念解析 大分类 ---
 [[sidebar_docs]]
