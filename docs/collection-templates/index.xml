@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>采集模板使用 on 据吉文档</title><link>https://docs.jujidata.com/docs/collection-templates/</link><description>Recent content in 采集模板使用 on 据吉文档</description><generator>Hugo</generator><language>zh-CN</language><copyright>Copyright (c) 2020-2026 据吉网</copyright><lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0800</lastBuildDate><atom:link href="https://docs.jujidata.com/docs/collection-templates/index.xml" rel="self" type="application/rss+xml"/><item><title>人脸采集</title><link>https://docs.jujidata.com/docs/collection-templates/face-collection/</link><pubDate>Mon, 14 Dec 2026 09:00:00 +0800</pubDate><guid>https://docs.jujidata.com/docs/collection-templates/face-collection/</guid><description>&lt;h2 id="模板预览"&gt;模板预览&lt;/h2&gt;
+&lt;p&gt;
+
+&lt;img
+ src="../../docs/collection-templates/face-collection/images/face-collection_hu_e2210365b2a7a4cf.webp"
+ width="2012"
+ height="1022"
+ decoding="async"
+ fetchpriority="auto"
+ loading="lazy"
+ alt="人脸采集表单预览"
+ id="h-rh-i-0"
+&gt;&lt;/p&gt;
+&lt;h2 id="模板字段"&gt;模板字段&lt;/h2&gt;
+&lt;table&gt;
+ &lt;thead&gt;
+ &lt;tr&gt;
+ &lt;th style="text-align: left"&gt;字段&lt;/th&gt;
+ &lt;th style="text-align: left"&gt;用途&lt;/th&gt;
+ &lt;/tr&gt;
+ &lt;/thead&gt;
+ &lt;tbody&gt;
+ &lt;tr&gt;
+ &lt;td style="text-align: left"&gt;&lt;strong&gt;照片&lt;/strong&gt;&lt;/td&gt;
+ &lt;td style="text-align: left"&gt;使用相机采集人脸图像，可启用人脸去重&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td style="text-align: left"&gt;&lt;strong&gt;被采人姓名&lt;/strong&gt;&lt;/td&gt;
+ &lt;td style="text-align: left"&gt;记录被采集人员姓名&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td style="text-align: left"&gt;&lt;strong&gt;手机号码&lt;/strong&gt;&lt;/td&gt;
+ &lt;td style="text-align: left"&gt;记录联系方式&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td style="text-align: left"&gt;&lt;strong&gt;年龄&lt;/strong&gt;&lt;/td&gt;
+ &lt;td style="text-align: left"&gt;记录年龄数值&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td style="text-align: left"&gt;&lt;strong&gt;性别&lt;/strong&gt;&lt;/td&gt;
+ &lt;td style="text-align: left"&gt;从模板配置的选项中选择&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="选择和配置模板"&gt;选择和配置模板&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;在数据采集平台打开 &lt;strong&gt;项目设置 → 模板设置&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;点击 &lt;strong&gt;浏览模版&lt;/strong&gt;，在模板列表中选择 &lt;strong&gt;人脸采集&lt;/strong&gt;，再点击 &lt;strong&gt;选择该模版继续编辑&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;在 &lt;strong&gt;可视化模版&lt;/strong&gt;中调整字段、显示名称、必填项和选项，或切换到 &lt;strong&gt;代码模版&lt;/strong&gt;编辑 XML。&lt;/li&gt;
+&lt;li&gt;核对右侧的表单预览后点击 &lt;strong&gt;保存&lt;/strong&gt;。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;人脸去重需要企业开通权限并有剩余额度。若企业未开通，在模板编辑器点击 &lt;strong&gt;不启用查重&lt;/strong&gt; 后再保存。启用查重的相机字段可在 &lt;strong&gt;常规设置&lt;/strong&gt;中调整自动拍照等选项。&lt;/p&gt;</description></item></channel></rss>

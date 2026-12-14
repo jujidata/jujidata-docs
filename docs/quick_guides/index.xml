@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>据吉网做什么的？ on 据吉文档</title><link>https://docs.jujidata.com/docs/quick_guides/</link><description>Recent content in 据吉网做什么的？ on 据吉文档</description><generator>Hugo</generator><language>zh-CN</language><copyright>Copyright (c) 2020-2026 据吉网</copyright><lastBuildDate>Thu, 29 Oct 2026 12:00:00 +0800</lastBuildDate><atom:link href="https://docs.jujidata.com/docs/quick_guides/index.xml" rel="self" type="application/rss+xml"/><item><title>据吉网：我们可以做什么？</title><link>https://docs.jujidata.com/docs/quick_guides/intro/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://docs.jujidata.com/docs/quick_guides/intro/</guid><description>&lt;h1 id="快速了解据吉网"&gt;快速了解据吉网&lt;/h1&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>据吉网做什么的？ on 据吉文档</title><link>https://docs.jujidata.com/docs/quick_guides/</link><description>Recent content in 据吉网做什么的？ on 据吉文档</description><generator>Hugo</generator><language>zh-CN</language><copyright>Copyright (c) 2020-2026 据吉网</copyright><lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0800</lastBuildDate><atom:link href="https://docs.jujidata.com/docs/quick_guides/index.xml" rel="self" type="application/rss+xml"/><item><title>据吉网：我们可以做什么？</title><link>https://docs.jujidata.com/docs/quick_guides/intro/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://docs.jujidata.com/docs/quick_guides/intro/</guid><description>&lt;h1 id="快速了解据吉网"&gt;快速了解据吉网&lt;/h1&gt;
 &lt;hr&gt;
 &lt;h2 id="1-全面的标注工具能力"&gt;1. 全面的标注工具能力&lt;/h2&gt;
 &lt;ul&gt;
@@ -336,7 +336,44 @@ A: 强大的案例库、快速的响应速度以及在试标环节展现出的�
  loading="lazy"
  alt="team-switch1"
  id="h-rh-i-2"
-&gt;&lt;/p&gt;</description></item><item><title>快速上手：标注插件开发</title><link>https://docs.jujidata.com/docs/quick_guides/prediction-plugin/</link><pubDate>Wed, 17 Jun 2026 09:06:20 +0000</pubDate><guid>https://docs.jujidata.com/docs/quick_guides/prediction-plugin/</guid><description>&lt;h1 id="标注平台预标注插件开发说明"&gt;标注平台预标注插件开发说明&lt;/h1&gt;
+&gt;&lt;/p&gt;</description></item><item><title>快速上手：数据采集</title><link>https://docs.jujidata.com/docs/quick_guides/data-collection/</link><pubDate>Mon, 14 Dec 2026 09:00:00 +0800</pubDate><guid>https://docs.jujidata.com/docs/quick_guides/data-collection/</guid><description>&lt;h1 id="数据采集操作指南"&gt;数据采集操作指南&lt;/h1&gt;
+&lt;p&gt;据吉网支持按项目配置采集界面，由项目成员或服务商通过采集平台提交照片、文件及相关信息。项目创建时可选择&lt;strong&gt;自主采集&lt;/strong&gt;或&lt;strong&gt;外包采集&lt;/strong&gt;；两种模式共用采集表单和记录管理功能。&lt;/p&gt;
+&lt;p&gt;
+
+
+&lt;img
+ src="../../docs/quick_guides/images/data-collection-flow.svg"
+ decoding="async"
+ fetchpriority="auto"
+ loading="lazy"
+ alt="数据采集流程示意图"
+ id="h-rh-i-0"
+ class="markdown-svg"
+&gt;&lt;/p&gt;
+&lt;h2 id="一创建数据采集项目"&gt;一、创建数据采集项目&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;在项目管理页面创建项目，在“项目类型”中选择 &lt;strong&gt;数据采集&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;根据执行方式选择 &lt;strong&gt;自主采集&lt;/strong&gt;或&lt;strong&gt;外包采集&lt;/strong&gt;：自主采集由项目成员执行，外包采集由乙方服务团队执行。&lt;/li&gt;
+&lt;li&gt;填写项目名称和描述。外包采集还需按页面要求填写采集数量、采集要求、时间安排等信息，并完成创建。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;
+
+&lt;img
+ src="../../docs/quick_guides/images/collection-project-create_hu_4f010ac3542177cf.webp"
+ width="1795"
+ height="945"
+ decoding="async"
+ fetchpriority="auto"
+ loading="lazy"
+ alt="创建数据采集项目并选择服务类型"
+ id="h-rh-i-1"
+&gt;&lt;/p&gt;
+&lt;h2 id="二配置采集界面"&gt;二、配置采集界面&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;自主采集&lt;/strong&gt;可从顶部导航的 &lt;strong&gt;数据采集平台&lt;/strong&gt;选择项目，再进入 &lt;strong&gt;项目设置 → 模板设置&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;外包采集&lt;/strong&gt;完成签约和预付款后，甲乙双方均可在 &lt;strong&gt;项目进度 → 配置采集项目&lt;/strong&gt;点击 &lt;strong&gt;去配置&lt;/strong&gt;，配置采集界面。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;打开 &lt;strong&gt;采集界面&lt;/strong&gt;后，点击 &lt;strong&gt;浏览模版&lt;/strong&gt;，选择 &lt;strong&gt;人脸采集&lt;/strong&gt;，再点击 &lt;strong&gt;选择该模版继续编辑&lt;/strong&gt;。&lt;/p&gt;</description></item><item><title>快速上手：标注插件开发</title><link>https://docs.jujidata.com/docs/quick_guides/prediction-plugin/</link><pubDate>Wed, 17 Jun 2026 09:06:20 +0000</pubDate><guid>https://docs.jujidata.com/docs/quick_guides/prediction-plugin/</guid><description>&lt;h1 id="标注平台预标注插件开发说明"&gt;标注平台预标注插件开发说明&lt;/h1&gt;
 &lt;p&gt;
 
 &lt;a class="link link--text" href="https://jujidata.com/downloadApp" rel="external"&gt;据吉桌面版&lt;/a&gt;支持接入本地的
