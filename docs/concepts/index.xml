@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>标注概念 (Concepts) on 据吉文档</title><link>https://docs.jujidata.com/docs/concepts/</link><description>Recent content in 标注概念 (Concepts) on 据吉文档</description><generator>Hugo</generator><language>zh-CN</language><copyright>Copyright (c) 2020-2026 据吉网</copyright><lastBuildDate>Thu, 07 May 2026 15:45:00 +0800</lastBuildDate><atom:link href="https://docs.jujidata.com/docs/concepts/index.xml" rel="self" type="application/rss+xml"/><item><title>功能介绍：账号权限说明书 (IAM)</title><link>https://docs.jujidata.com/docs/concepts/juji-iam/</link><pubDate>Wed, 25 Mar 2026 10:00:00 +0800</pubDate><guid>https://docs.jujidata.com/docs/concepts/juji-iam/</guid><description>&lt;h2 id="1-角色定义"&gt;1. 角色定义&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>标注概念 (Concepts) on 据吉文档</title><link>https://docs.jujidata.com/docs/concepts/</link><description>Recent content in 标注概念 (Concepts) on 据吉文档</description><generator>Hugo</generator><language>zh-CN</language><copyright>Copyright (c) 2020-2026 据吉网</copyright><lastBuildDate>Wed, 30 Dec 2026 10:00:00 +0800</lastBuildDate><atom:link href="https://docs.jujidata.com/docs/concepts/index.xml" rel="self" type="application/rss+xml"/><item><title>功能介绍：账号权限说明书 (IAM)</title><link>https://docs.jujidata.com/docs/concepts/juji-iam/</link><pubDate>Wed, 25 Mar 2026 10:00:00 +0800</pubDate><guid>https://docs.jujidata.com/docs/concepts/juji-iam/</guid><description>&lt;h2 id="1-角色定义"&gt;1. 角色定义&lt;/h2&gt;
 &lt;table&gt;
  &lt;thead&gt;
  &lt;tr&gt;
@@ -839,7 +839,43 @@
 &lt;h3 id="个人vip"&gt;个人VIP&lt;/h3&gt;
 &lt;p&gt;可以选择不同的支付方式：银行卡、支付宝、微信支付&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;个人账号只能给自己购买 VIP&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;选择 &lt;code&gt;购买时长&lt;/code&gt; ，点击 &lt;code&gt;立即支付&lt;/code&gt; 即可购买&lt;/p&gt;</description></item><item><title>功能介绍：AI 预标注插件</title><link>https://docs.jujidata.com/docs/concepts/pre-annotation/</link><pubDate>Tue, 24 Mar 2026 21:15:00 +0800</pubDate><guid>https://docs.jujidata.com/docs/concepts/pre-annotation/</guid><description>&lt;h1 id="预标注插件的使用"&gt;预标注插件的使用&lt;/h1&gt;
+&lt;p&gt;选择 &lt;code&gt;购买时长&lt;/code&gt; ，点击 &lt;code&gt;立即支付&lt;/code&gt; 即可购买&lt;/p&gt;</description></item><item><title>功能介绍：全员工作统计</title><link>https://docs.jujidata.com/docs/concepts/work-statistics/</link><pubDate>Wed, 30 Dec 2026 10:00:00 +0800</pubDate><guid>https://docs.jujidata.com/docs/concepts/work-statistics/</guid><description>&lt;h1 id="功能介绍全员工作统计"&gt;功能介绍：全员工作统计&lt;/h1&gt;
+&lt;p&gt;全员工作统计是面向企业管理员的汇总看板，用于查看当前企业内员工在指定周期、项目范围内的标注与采集工作量、任务状态分布以及每日工作量变化。&lt;/p&gt;
+&lt;h2 id="一入口与权限"&gt;一、入口与权限&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;入口：账号管理 → 全员工作统计。&lt;/li&gt;
+&lt;li&gt;仅企业管理员角色可以访问：据吉管理员、企业超级管理员、企业管理员。&lt;/li&gt;
+&lt;li&gt;数据范围限定在当前登录企业的有效成员及当前操作人有权查看的正式项目，不能通过地址栏参数跨企业查询。&lt;/li&gt;
+&lt;li&gt;点击员工姓名可进入该员工的工作统计详情页，详情页沿用当前周期、日期和项目范围。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="二页面结构"&gt;二、页面结构&lt;/h2&gt;
+&lt;h3 id="1-任务类型切换"&gt;1. 任务类型切换&lt;/h3&gt;
+&lt;p&gt;页面顶部支持在「标注」和「采集」之间切换，上下图表的状态口径会同步切换：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;标注类型：标注、审核、打回。&lt;/li&gt;
+&lt;li&gt;采集类型：已提交、待提交、被查重、不合格。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+
+&lt;img
+ src="../../docs/concepts/images/work-statistics-overview_hu_5fbdfb1cf36d6001.webp"
+ width="1600"
+ height="1200"
+ decoding="async"
+ fetchpriority="auto"
+ loading="lazy"
+ alt="全员工作统计概览"
+ id="h-rh-i-0"
+&gt;&lt;/p&gt;
+&lt;h3 id="2-员工任务类型对比"&gt;2. 员工任务类型对比&lt;/h3&gt;
+&lt;p&gt;以横向多色堆叠柱展示每位员工在当前筛选范围内的任务量与状态占比：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;悬停柱状分段可查看「员工 + 状态 + 任务数」。&lt;/li&gt;
+&lt;li&gt;员工姓名按任务量从高到低排列，点击姓名进入个人统计详情。&lt;/li&gt;
+&lt;li&gt;任务类型切换后，分段颜色与状态定义同步更新。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="3-员工每日工作量"&gt;3. 员工每日工作量&lt;/h3&gt;
+&lt;p&gt;按上海自然日展示选中员工每日工作量变化，不同状态使用对应颜色堆叠：&lt;/p&gt;</description></item><item><title>功能介绍：AI 预标注插件</title><link>https://docs.jujidata.com/docs/concepts/pre-annotation/</link><pubDate>Tue, 24 Mar 2026 21:15:00 +0800</pubDate><guid>https://docs.jujidata.com/docs/concepts/pre-annotation/</guid><description>&lt;h1 id="预标注插件的使用"&gt;预标注插件的使用&lt;/h1&gt;
 &lt;p&gt;使用预标注插件功能，必须先下载并登录&lt;strong&gt;据吉客户端&lt;/strong&gt;，网页版暂不支持该插件能力。本文完整介绍插件上传、启用、使用、管理及常见注意事项。&lt;/p&gt;
 &lt;h2 id="一前期准备"&gt;一、前期准备&lt;/h2&gt;
 &lt;ol&gt;
